@@ -82927,5 +82927,35 @@
     "medium": "DVD",
     "cover": "thumbs/local-frasier-the-complete-series-2020-my32gpgr.jpg",
     "needsReview": ""
+  },
+  {
+    "id": "tt4540710",
+    "uid": "u24kl7j3ip25",
+    "title": "Miss Sloane",
+    "sortTitle": "Miss Sloane",
+    "director": "John Madden",
+    "year": "2016",
+    "actors": [
+      "Jessica Chastain",
+      "Mark Strong",
+      "Gugu Mbatha-Raw",
+      "Alison Pill",
+      "Michael Stuhlbarg",
+      "Jake Lacy",
+      "David Wilson Barnes",
+      "Dylan Baker",
+      "Raoul Bhaneja",
+      "Chuck Shamata"
+    ],
+    "writers": [
+      {
+        "job": "Writer",
+        "name": "Jonathan Perera"
+      }
+    ],
+    "genre": "Thriller",
+    "medium": "Blu-ray",
+    "cover": "thumbs/tt4540710.jpg",
+    "needsReview": ""
   }
 ]
