@@ -82957,5 +82957,43 @@
     "medium": "Blu-ray",
     "cover": "thumbs/tt4540710.jpg",
     "needsReview": ""
+  },
+  {
+    "id": "tt15239678",
+    "uid": "ufyikvsnlr6q",
+    "title": "Dune: Part Two",
+    "sortTitle": "Dune: Part Two",
+    "director": "Denis Villeneuve",
+    "year": "2024",
+    "actors": [
+      "Timothée Chalamet",
+      "Zendaya",
+      "Rebecca Ferguson",
+      "Javier Bardem",
+      "Josh Brolin",
+      "Austin Butler",
+      "Florence Pugh",
+      "Dave Bautista",
+      "Christopher Walken",
+      "Léa Seydoux"
+    ],
+    "writers": [
+      {
+        "job": "Screenplay",
+        "name": "Denis Villeneuve"
+      },
+      {
+        "job": "Screenplay",
+        "name": "Jon Spaihts"
+      },
+      {
+        "job": "Novel",
+        "name": "Frank Herbert"
+      }
+    ],
+    "genre": "Science Fiction",
+    "medium": "Blu-ray",
+    "cover": "thumbs/tt15239678.jpg",
+    "needsReview": ""
   }
 ]
