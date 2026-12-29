@@ -1,4 +1,4 @@
-const CACHE_VERSION = 'movie-shelf-v7.0.12';
+const CACHE_VERSION = 'movie-shelf-v7.0.13';
 const CORE_ASSETS = [
   'index.html',
   'admin.html',
@@ -27,7 +27,7 @@ self.addEventListener('install', (event) => {
 self.addEventListener('activate', (event) => {
   event.waitUntil(
     caches.keys().then((names) =>
-      Promise.all(names.filter((n) => n !== CACHE_VERSION).map((n) => caches.delete(n)))
+      Promise.all(names.filter(n => n.startsWith('movie-shelf-') && n !== CACHE_VERSION).map((n) => caches.delete(n)))
     )
   );
   self.clients.claim();
