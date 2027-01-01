@@ -82995,5 +82995,47 @@
     "medium": "Blu-ray",
     "cover": "thumbs/tt15239678.jpg",
     "needsReview": ""
+  },
+  {
+    "id": "tt22898462",
+    "uid": "u8v1idbp0kaf",
+    "title": "The Conjuring: Last Rites",
+    "sortTitle": "Conjuring: Last Rites",
+    "director": "Michael Chaves",
+    "year": "2025",
+    "actors": [
+      "Patrick Wilson",
+      "Vera Farmiga",
+      "Mia Tomlinson",
+      "Ben Hardy",
+      "Rebecca Calder",
+      "Tilly Walker",
+      "Elliot Cowan",
+      "Shannon Kook",
+      "Steve Coulter",
+      "Kíla Lord Cassidy"
+    ],
+    "writers": [
+      {
+        "job": "Screenplay",
+        "name": "Ian B. Goldberg"
+      },
+      {
+        "job": "Screenplay",
+        "name": "Richard Naing"
+      },
+      {
+        "job": "Screenplay",
+        "name": "David Leslie Johnson-McGoldrick"
+      },
+      {
+        "job": "Story",
+        "name": "David Leslie Johnson-McGoldrick"
+      }
+    ],
+    "genre": "Horror",
+    "medium": "DVD",
+    "cover": "thumbs/tt22898462.jpg",
+    "needsReview": ""
   }
 ]
