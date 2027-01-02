@@ -83394,7 +83394,7 @@
     "writers": [],
     "genre": "",
     "medium": "DVD",
-    "cover": "thumbs/tmdb-1094052.jpg",
+    "cover": "thumbs/tmdb-1094052-myekcfah.jpg",
     "needsReview": ""
   },
   {
@@ -83551,6 +83551,155 @@
     "genre": "",
     "medium": "DVD",
     "cover": "thumbs/local-take-it-to-the-limit-.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "local-the-bible-2013",
+    "uid": "u361utsn0b3w",
+    "title": "The Bible",
+    "sortTitle": "Bible",
+    "director": "",
+    "year": "2013",
+    "actors": [],
+    "writers": [],
+    "genre": "Faith-Based",
+    "medium": "DVD",
+    "cover": "thumbs/local-the-bible-2013.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "local-bible-secrets-revealed-2013",
+    "uid": "uaox80p65sy0",
+    "title": "Bible Secrets Revealed",
+    "sortTitle": "Bible Secrets Revealed",
+    "director": "",
+    "year": "2013",
+    "actors": [],
+    "writers": [],
+    "genre": "Faith-Based",
+    "medium": "DVD",
+    "cover": "thumbs/local-bible-secrets-revealed-2013.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "tt1121971",
+    "uid": "u1epo8ngy9r6",
+    "title": "The Star of Bethlehem",
+    "sortTitle": "Star of Bethlehem",
+    "director": "Stephen Vidano",
+    "year": "2007",
+    "actors": [
+      "Frederick A. Larson"
+    ],
+    "writers": [
+      {
+        "job": "Writer",
+        "name": "Frederick A. Larson"
+      }
+    ],
+    "genre": "Documentary",
+    "medium": "DVD",
+    "cover": "thumbs/tt1121971.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "local-thunder-road-",
+    "uid": "uuggx3rhcazv",
+    "title": "Thunder Road",
+    "sortTitle": "Thunder Road",
+    "director": "",
+    "year": "",
+    "actors": [],
+    "writers": [],
+    "genre": "",
+    "medium": "DVD",
+    "cover": "thumbs/local-thunder-road-.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "local-discovered-series-",
+    "uid": "uitd2a3r01wy",
+    "title": "Discovered Series",
+    "sortTitle": "Discovered Series",
+    "director": "",
+    "year": "",
+    "actors": [
+      "Ron Wyatt"
+    ],
+    "writers": [],
+    "genre": "",
+    "medium": "DVD",
+    "cover": "thumbs/local-discovered-series-myekznwq.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "local-the-intelligent-design-collection-",
+    "uid": "uchpr584q9p0",
+    "title": "The Intelligent Design Collection",
+    "sortTitle": "Intelligent Design Collection",
+    "director": "",
+    "year": "",
+    "actors": [],
+    "writers": [],
+    "genre": "",
+    "medium": "DVD",
+    "cover": "thumbs/local-the-intelligent-design-collection-.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "local-wow-hits-2009-",
+    "uid": "uylfukzq2h60",
+    "title": "WOW Hits 2009",
+    "sortTitle": "WOW Hits 2009",
+    "director": "",
+    "year": "",
+    "actors": [],
+    "writers": [],
+    "genre": "",
+    "medium": "DVD",
+    "cover": "thumbs/local-wow-hits-2009-.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "local-mvl63-2008",
+    "uid": "uqs5jy76m5ka",
+    "title": "MVL63",
+    "sortTitle": "MVL63",
+    "director": "",
+    "year": "2008",
+    "actors": [],
+    "writers": [],
+    "genre": "",
+    "medium": "DVD",
+    "cover": "thumbs/local-mvl63-2008.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "local-mvl89-2015",
+    "uid": "uuew89vspsgm",
+    "title": "MVL89",
+    "sortTitle": "MVL89",
+    "director": "",
+    "year": "2015",
+    "actors": [],
+    "writers": [],
+    "genre": "",
+    "medium": "DVD",
+    "cover": "thumbs/_no-poster.svg",
+    "needsReview": ""
+  },
+  {
+    "id": "local-mvl88-2015",
+    "uid": "u7ft8gf351dw",
+    "title": "MVL88",
+    "sortTitle": "MVL88",
+    "director": "",
+    "year": "2015",
+    "actors": [],
+    "writers": [],
+    "genre": "",
+    "medium": "DVD",
+    "cover": "thumbs/_no-poster.svg",
     "needsReview": ""
   }
 ]
