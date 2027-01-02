@@ -3787,7 +3787,7 @@
       }
     ],
     "uid": "tt0808151~0",
-    "customSort": "DaVinci Code 2"
+    "customSort": "Da Vinci Code 2"
   },
   {
     "id": "tt0109127",
@@ -14870,74 +14870,6 @@
     "uid": "tt0112792~0"
   },
   {
-    "id": "tt0118928",
-    "title": "Dante's Peak",
-    "sortTitle": "Dante's Peak",
-    "director": "Roger Donaldson",
-    "year": "1997",
-    "actors": [
-      "Pierce Brosnan",
-      "Linda Hamilton",
-      "Jamie Renée Smith",
-      "Jeremy Foley",
-      "Elizabeth Hoffman",
-      "Charles Hallahan",
-      "Grant Heslov",
-      "Kirk Trutner",
-      "Arabella Field",
-      "Tzi Ma"
-    ],
-    "genre": "Action",
-    "medium": "VHS",
-    "cover": "thumbs/tt0118928.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Leslie Bohem"
-      },
-      {
-        "job": "Storyboard",
-        "name": "Timothy Braniff"
-      }
-    ],
-    "uid": "tt0118928~0"
-  },
-  {
-    "id": "tt0118928",
-    "title": "Dante's Peak",
-    "sortTitle": "Dante's Peak",
-    "director": "Roger Donaldson",
-    "year": "1997",
-    "actors": [
-      "Pierce Brosnan",
-      "Linda Hamilton",
-      "Jamie Renée Smith",
-      "Jeremy Foley",
-      "Elizabeth Hoffman",
-      "Charles Hallahan",
-      "Grant Heslov",
-      "Kirk Trutner",
-      "Arabella Field",
-      "Tzi Ma"
-    ],
-    "genre": "Action",
-    "medium": "DVD",
-    "cover": "thumbs/tt0118928.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Leslie Bohem"
-      },
-      {
-        "job": "Storyboard",
-        "name": "Timothy Braniff"
-      }
-    ],
-    "uid": "tt0118928~1"
-  },
-  {
     "id": "tt0287978",
     "title": "Daredevil",
     "sortTitle": "Daredevil",
@@ -15648,44 +15580,6 @@
     "uid": "tt0319262~0"
   },
   {
-    "id": "tt0319262",
-    "title": "The Day After Tomorrow",
-    "sortTitle": "Day After Tomorrow",
-    "director": "Roland Emmerich",
-    "year": "2004",
-    "actors": [
-      "Dennis Quaid",
-      "Jake Gyllenhaal",
-      "Emmy Rossum",
-      "Dash Mihok",
-      "Jay O. Sanders",
-      "Sela Ward",
-      "Austin Nichols",
-      "Arjay Smith",
-      "Tamlyn Tomita",
-      "Sasha Roiz"
-    ],
-    "genre": "Action",
-    "medium": "DVD",
-    "cover": "thumbs/tt0319262.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Jeffrey Nachmanoff"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Roland Emmerich"
-      },
-      {
-        "job": "Story",
-        "name": "Roland Emmerich"
-      }
-    ],
-    "uid": "tt0319262~1"
-  },
-  {
     "id": "tt0043456",
     "title": "The Day the Earth Stood Still",
     "sortTitle": "Day the Earth Stood Still",
@@ -15806,40 +15700,6 @@
       "Colin Fox"
     ],
     "genre": "Action",
-    "medium": "VHS",
-    "cover": "thumbs/tt0116040.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Leslie Bohem"
-      },
-      {
-        "job": "Story Editor",
-        "name": "Julie Hansen"
-      }
-    ],
-    "uid": "tt0116040~0"
-  },
-  {
-    "id": "tt0116040",
-    "title": "Daylight",
-    "sortTitle": "Daylight",
-    "director": "Rob Cohen",
-    "year": "1996",
-    "actors": [
-      "Sylvester Stallone",
-      "Amy Brenneman",
-      "Viggo Mortensen",
-      "Dan Hedaya",
-      "Jay O. Sanders",
-      "Karen Young",
-      "Claire Bloom",
-      "Vanessa Bell Calloway",
-      "Renoly Santiago",
-      "Colin Fox"
-    ],
-    "genre": "Action",
     "medium": "DVD",
     "cover": "thumbs/tt0116040.jpg",
     "needsReview": "",
@@ -15854,44 +15714,6 @@
       }
     ],
     "uid": "tt0116040~1"
-  },
-  {
-    "id": "tt0099371",
-    "title": "Days of Thunder",
-    "sortTitle": "Days of Thunder",
-    "director": "Tony Scott",
-    "year": "1990",
-    "actors": [
-      "Tom Cruise",
-      "Robert Duvall",
-      "Nicole Kidman",
-      "Randy Quaid",
-      "Cary Elwes",
-      "Michael Rooker",
-      "Fred Dalton Thompson",
-      "John C. Reilly",
-      "J.C. Quinn",
-      "Caroline Williams"
-    ],
-    "genre": "Action",
-    "medium": "VHS",
-    "cover": "thumbs/tt0099371.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Robert Towne"
-      },
-      {
-        "job": "Story",
-        "name": "Robert Towne"
-      },
-      {
-        "job": "Story",
-        "name": "Tom Cruise"
-      }
-    ],
-    "uid": "tt0099371~0"
   },
   {
     "id": "tt0099371",
@@ -16152,31 +15974,17 @@
   },
   {
     "id": "tt4182734",
-    "title": "The Dean Martin Celebrity Roasts: Dean Martin",
-    "sortTitle": "Dean Martin Celebrity Roasts: Dean Martin",
+    "title": "The Dean Martin Celebrity Roasts: Frank Sinatra",
+    "sortTitle": "Dean Martin Celebrity Roasts: Frank Sinatra",
     "director": "",
-    "year": "1976",
+    "year": "",
     "actors": [],
     "genre": "Comedy",
     "medium": "DVD",
-    "cover": "thumbs/tt4182734-mww9pill.jpg",
+    "cover": "thumbs/tt4182734-myerdfiu.jpg",
     "needsReview": "no director; no actors; no TMDB match found; no cover art available",
     "writers": [],
     "uid": "tt4182734~0"
-  },
-  {
-    "id": "tt1277706",
-    "title": "The Dean Martin Celebrity Roasts: Jimmy Stewart",
-    "sortTitle": "Dean Martin Celebrity Roasts: Jimmy Stewart",
-    "director": "",
-    "year": "1978",
-    "actors": [],
-    "genre": "Comedy",
-    "medium": "DVD",
-    "cover": "thumbs/tt1277706-mww9pp2h.jpg",
-    "needsReview": "no director; no actors; no TMDB match found; no cover art available",
-    "writers": [],
-    "uid": "tt1277706~0"
   },
   {
     "id": "tt0989757",
@@ -16253,36 +16061,6 @@
       }
     ],
     "uid": "tt0452608~0"
-  },
-  {
-    "id": "tt0064208",
-    "title": "Death Rides a Horse",
-    "sortTitle": "Death Rides a Horse",
-    "director": "Giulio Petroni",
-    "year": "1967",
-    "actors": [
-      "Lee Van Cleef",
-      "John Phillip Law",
-      "Mario Brega",
-      "Luigi Pistilli",
-      "Anthony Dawson",
-      "José Torres",
-      "Franco Balducci",
-      "Bruno Corazzari",
-      "Felicita Fanny",
-      "Ignazio Leone"
-    ],
-    "genre": "Western",
-    "medium": "DVD",
-    "cover": "thumbs/tt0064208.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Luciano Vincenzoni"
-      }
-    ],
-    "uid": "tt0064208~0"
   },
   {
     "id": "tt3481210",
@@ -16744,36 +16522,6 @@
     "uid": "tt0398017~0"
   },
   {
-    "id": "tt0112851",
-    "title": "Desperado",
-    "sortTitle": "Desperado",
-    "director": "Robert Rodriguez",
-    "year": "1995",
-    "actors": [
-      "Antonio Banderas",
-      "Salma Hayek",
-      "Joaquim de Almeida",
-      "Cheech Marin",
-      "Steve Buscemi",
-      "Carlos Gómez",
-      "Quentin Tarantino",
-      "Tito Larriva",
-      "Angel Aviles",
-      "Danny Trejo"
-    ],
-    "genre": "Action",
-    "medium": "DVD",
-    "cover": "thumbs/tt0112851.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Robert Rodriguez"
-      }
-    ],
-    "uid": "tt0112851~0"
-  },
-  {
     "id": "tt1323594",
     "title": "Despicable Me",
     "sortTitle": "Despicable Me",
@@ -16814,48 +16562,6 @@
       }
     ],
     "uid": "tt1323594~0"
-  },
-  {
-    "id": "tt1690953",
-    "title": "Despicable Me 2",
-    "sortTitle": "Despicable Me 2",
-    "director": "Pierre Coffin",
-    "year": "2013",
-    "actors": [
-      "Steve Carell",
-      "Kristen Wiig",
-      "Benjamin Bratt",
-      "Miranda Cosgrove",
-      "Russell Brand",
-      "Ken Jeong",
-      "Steve Coogan",
-      "Elsie Kate Fisher",
-      "Dana Gaier",
-      "Moises Arias"
-    ],
-    "genre": "Animation",
-    "medium": "DVD",
-    "cover": "thumbs/tt1690953.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Cinco Paul"
-      },
-      {
-        "job": "Writer",
-        "name": "Ken Daurio"
-      },
-      {
-        "job": "Storyboard",
-        "name": "Wilbert Plijnaar"
-      },
-      {
-        "job": "Storyboard",
-        "name": "Matthew Nealon"
-      }
-    ],
-    "uid": "tt1690953~0"
   },
   {
     "id": "tt1690953",
@@ -16936,40 +16642,6 @@
       }
     ],
     "uid": "tt0062883~0"
-  },
-  {
-    "id": "tmdb-350",
-    "title": "Devil Wears Prada",
-    "sortTitle": "Devil Wears Prada",
-    "director": "David Frankel",
-    "year": "2006",
-    "actors": [
-      "Meryl Streep",
-      "Anne Hathaway",
-      "Emily Blunt",
-      "Stanley Tucci",
-      "Simon Baker",
-      "Adrian Grenier",
-      "Tracie Thoms",
-      "Rich Sommer",
-      "Daniel Sunjata",
-      "David Marshall Grant"
-    ],
-    "genre": "Drama",
-    "medium": "DVD",
-    "cover": "thumbs/tmdb-350.jpg",
-    "needsReview": "no IMDb ID; no year; no director; no actors; no genre; matched by title search, not IMDb ID — verify; backfilled from TMDB: director, actors, genre, year — verify",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Aline Brosh McKenna"
-      },
-      {
-        "job": "Novel",
-        "name": "Lauren Weisberger"
-      }
-    ],
-    "uid": "tmdb-350~0"
   },
   {
     "id": "tt0458352",
@@ -17305,8 +16977,8 @@
   },
   {
     "id": "tt0393597",
-    "title": "Disneynature: Earth",
-    "sortTitle": "Disneynature: Earth",
+    "title": "Earth",
+    "sortTitle": "Earth",
     "director": "Alastair Fothergill",
     "year": "2007",
     "actors": [
@@ -17806,40 +17478,6 @@
     "uid": "local-don-quixote-unk-pro-active-entertainment-~0"
   },
   {
-    "id": "tt0080645",
-    "title": "Don’t Answer the Phone",
-    "sortTitle": "Don’t Answer the Phone",
-    "director": "Robert Hammer",
-    "year": "1980",
-    "actors": [
-      "James Westmoreland",
-      "Ben Frank",
-      "Flo Lawrence",
-      "Nicholas Worth",
-      "Denise Galik",
-      "Stan Haze",
-      "Gary Allen",
-      "Michael D. Castle",
-      "Pamela Jean Bryant",
-      "Ted Chapman"
-    ],
-    "genre": "Horror",
-    "medium": "DVD",
-    "cover": "thumbs/tt0080645.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Robert Hammer"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Michael D. Castle"
-      }
-    ],
-    "uid": "tt0080645~0"
-  },
-  {
     "id": "tt4160708",
     "title": "Don't Breathe",
     "sortTitle": "Don't Breathe",
@@ -17872,36 +17510,6 @@
       }
     ],
     "uid": "tt4160708~0"
-  },
-  {
-    "id": "tt0069994",
-    "title": "Don't Look in the Basement",
-    "sortTitle": "Don't Look in the Basement",
-    "director": "S.F. Brownrigg",
-    "year": "1973",
-    "actors": [
-      "Bill McGhee",
-      "Jessie Lee Fulton",
-      "Robert Dracup",
-      "Harryette Warren",
-      "Michael Harvey",
-      "Jessie Kirby",
-      "Hugh Feagin",
-      "Betty Chandler",
-      "Camilla Carr",
-      "Gene Ross"
-    ],
-    "genre": "Horror",
-    "medium": "DVD",
-    "cover": "thumbs/tt0069994.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Tim Pope"
-      }
-    ],
-    "uid": "tt0069994~0"
   },
   {
     "id": "tt0260866",
@@ -18121,8 +17729,8 @@
   },
   {
     "id": "tt0000000",
-    "title": "End of Watch / Homefront",
-    "sortTitle": "End of Watch / Homefront",
+    "title": "Homefront / End of Watch",
+    "sortTitle": "Homefront / End of Watch",
     "director": "",
     "year": "",
     "actors": [],
@@ -18131,7 +17739,11 @@
     "cover": "thumbs/tt0000000-mwwa04ma.jpg",
     "needsReview": "no year; no director; no actors; no genre; no TMDB match found; no cover art available",
     "writers": [],
-    "uid": "tt0000000~26"
+    "uid": "tt0000000~26",
+    "contents": [
+      "End of Watch",
+      "Homefront"
+    ]
   },
   {
     "id": "tt0150377",
@@ -18349,8 +17961,8 @@
   },
   {
     "id": "tt0312528",
-    "title": "Dr. Seuss' The Cat in the Hat",
-    "sortTitle": "Dr. Seuss' The Cat in the Hat",
+    "title": "The Cat in the Hat",
+    "sortTitle": "Cat in the Hat",
     "director": "Bo Welch",
     "year": "2003",
     "actors": [
@@ -18691,36 +18303,6 @@
     "uid": "tt2113625~0"
   },
   {
-    "id": "tt0079082",
-    "title": "The Driller Killer",
-    "sortTitle": "Driller Killer",
-    "director": "Abel Ferrara",
-    "year": "1979",
-    "actors": [
-      "Carolyn Marz",
-      "Baybi Day",
-      "Harry Schultz",
-      "Alan Wynroth",
-      "Maria Helhoski",
-      "James O'Hara",
-      "Richard Howorth",
-      "Louis Mascolo",
-      "Tommy Santora",
-      "Nicholas St. John"
-    ],
-    "genre": "Suspense/Thriller",
-    "medium": "DVD",
-    "cover": "thumbs/tt0079082.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Nicholas St. John"
-      }
-    ],
-    "uid": "tt0079082~0"
-  },
-  {
     "id": "tt0780504",
     "title": "Drive",
     "sortTitle": "Drive",
@@ -18787,44 +18369,6 @@
       }
     ],
     "uid": "tt1502404~0"
-  },
-  {
-    "id": "tt0074434",
-    "title": "Drive-In Massacre",
-    "sortTitle": "Drive-In Massacre",
-    "director": "Stu Segall",
-    "year": "1977",
-    "actors": [
-      "John F. Goff",
-      "Steve Vincent",
-      "Douglas Gudbye",
-      "Verkina Flower",
-      "Robert E. Pearson",
-      "Catherine Barkley",
-      "Norman Sheridan",
-      "John Alderman",
-      "Jacqueline Giroux",
-      "Bruce Kimball"
-    ],
-    "genre": "Horror",
-    "medium": "DVD",
-    "cover": "thumbs/tt0074434.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "John F. Goff"
-      },
-      {
-        "job": "Screenplay",
-        "name": "George Buck Flower"
-      },
-      {
-        "job": "Original Story",
-        "name": "Stu Segall"
-      }
-    ],
-    "uid": "tt0074434~0"
   },
   {
     "id": "tt0132245",
@@ -19147,36 +18691,6 @@
     "uid": "tt0329028~0"
   },
   {
-    "id": "tt0264559",
-    "title": "Dumb Luck",
-    "sortTitle": "Dumb Luck",
-    "director": "Craig Clyde",
-    "year": "2003",
-    "actors": [
-      "Scott Baio",
-      "Tracy Nelson",
-      "Richard Moll",
-      "Hal Linden",
-      "Bobby Edner",
-      "Joey Miyashima",
-      "Todd Bridges",
-      "Eileen Brennan",
-      "Dustin Breau",
-      "Scott Subiono"
-    ],
-    "genre": "Comedy",
-    "medium": "DVD",
-    "cover": "thumbs/tt0264559.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Craig Clyde"
-      }
-    ],
-    "uid": "tt0264559~0"
-  },
-  {
     "id": "tt1160419",
     "title": "Dune",
     "sortTitle": "Dune",
@@ -19259,48 +18773,6 @@
       }
     ],
     "uid": "tt1059786~0"
-  },
-  {
-    "id": "tt0142256",
-    "title": "Earth Minus Zero",
-    "sortTitle": "Earth Minus Zero",
-    "director": "Joey Travolta",
-    "year": "1996",
-    "actors": [
-      "Pat Morita",
-      "Marcia Strassman",
-      "Brock Pierce",
-      "Sam J. Jones",
-      "Rhonda Shear",
-      "Don Stark",
-      "Dan McGee",
-      "Scott Carr",
-      "David E. Ornston",
-      "Nur Kahn"
-    ],
-    "genre": "Comedy",
-    "medium": "DVD",
-    "cover": "thumbs/tt0142256.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Jim Esposito"
-      },
-      {
-        "job": "Screenplay",
-        "name": "James Ford"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Gary LoConti"
-      },
-      {
-        "job": "Story",
-        "name": "Gary LoConti"
-      }
-    ],
-    "uid": "tt0142256~0"
   },
   {
     "id": "tt0765443",
@@ -19400,73 +18872,6 @@
     "uid": "tt0064276~0"
   },
   {
-    "id": "tt0064276",
-    "title": "Easy Rider",
-    "sortTitle": "Easy Rider",
-    "director": "Dennis Hopper",
-    "year": "1969",
-    "actors": [
-      "Peter Fonda",
-      "Jack Nicholson",
-      "Antonio Mendoza",
-      "Phil Spector",
-      "Mac Mashourian",
-      "Warren Finnerty",
-      "Tita Colorado",
-      "Luke Askew",
-      "Karen Black"
-    ],
-    "genre": "Adventure",
-    "medium": "DVD",
-    "cover": "thumbs/tt0064276.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Peter Fonda"
-      },
-      {
-        "job": "Writer",
-        "name": "Dennis Hopper"
-      },
-      {
-        "job": "Writer",
-        "name": "Terry Southern"
-      }
-    ],
-    "uid": "tt0064276~1"
-  },
-  {
-    "id": "tt0119051",
-    "title": "The Edge",
-    "sortTitle": "Edge",
-    "director": "Lee Tamahori",
-    "year": "1997",
-    "actors": [
-      "Anthony Hopkins",
-      "Alec Baldwin",
-      "Elle MacPherson",
-      "Harold Perrineau",
-      "Bart the Bear",
-      "L.Q. Jones",
-      "Kathleen Wilhoite",
-      "David Lindstedt",
-      "Mark Kiely",
-      "Eli Gabay"
-    ],
-    "genre": "Action",
-    "medium": "VHS",
-    "cover": "thumbs/tt0119051.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "David Mamet"
-      }
-    ],
-    "uid": "tt0119051~0"
-  },
-  {
     "id": "tt0119051",
     "title": "The Edge",
     "sortTitle": "Edge",
@@ -19529,48 +18934,6 @@
       }
     ],
     "uid": "tt1226273~0"
-  },
-  {
-    "id": "tt1631867",
-    "title": "Edge of Tomorrow",
-    "sortTitle": "Edge of Tomorrow",
-    "director": "Doug Liman",
-    "year": "2014",
-    "actors": [
-      "Tom Cruise",
-      "Emily Blunt",
-      "Brendan Gleeson",
-      "Bill Paxton",
-      "Jonas Armstrong",
-      "Tony Way",
-      "Kick Gurry",
-      "Franz Drameh",
-      "Dragomir Mrsic",
-      "Charlotte Riley"
-    ],
-    "genre": "Action",
-    "medium": "DVD",
-    "cover": "thumbs/tt1631867.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Christopher McQuarrie"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Jez Butterworth"
-      },
-      {
-        "job": "Screenplay",
-        "name": "John-Henry Butterworth"
-      },
-      {
-        "job": "Novel",
-        "name": "Hiroshi Sakurazaka"
-      }
-    ],
-    "uid": "tt1631867~0"
   },
   {
     "id": "tt1631867",
@@ -19651,150 +19014,6 @@
       }
     ],
     "uid": "tt0099487~0"
-  },
-  {
-    "id": "tt0099487",
-    "title": "Edward Scissorhands",
-    "sortTitle": "Edward Scissorhands",
-    "director": "Tim Burton",
-    "year": "1990",
-    "actors": [
-      "Johnny Depp",
-      "Winona Ryder",
-      "Dianne Wiest",
-      "Anthony Michael Hall",
-      "Kathy Baker",
-      "Robert Oliveri",
-      "Conchata Ferrell",
-      "Caroline Aaron",
-      "Dick Anthony Williams",
-      "O-Lan Jones"
-    ],
-    "genre": "Comedy",
-    "medium": "VHS",
-    "cover": "thumbs/tt0099487.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Caroline Thompson"
-      },
-      {
-        "job": "Story",
-        "name": "Caroline Thompson"
-      },
-      {
-        "job": "Story",
-        "name": "Tim Burton"
-      }
-    ],
-    "uid": "tt0099487~1"
-  },
-  {
-    "id": "tt0099487",
-    "title": "Edward Scissorhands",
-    "sortTitle": "Edward Scissorhands",
-    "director": "Tim Burton",
-    "year": "1990",
-    "actors": [
-      "Johnny Depp",
-      "Kathy Fleming",
-      "Cecil Hawkins",
-      "Susan Blommaert",
-      "Jackie Carson",
-      "Donna Pieroni",
-      "Joe Sheldon",
-      "Harvey Bellman",
-      "Dianne Wiest",
-      "Rex Fox"
-    ],
-    "genre": "Comedy",
-    "medium": "DVD",
-    "cover": "thumbs/tt0099487.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Caroline Thompson"
-      },
-      {
-        "job": "Story",
-        "name": "Caroline Thompson"
-      },
-      {
-        "job": "Story",
-        "name": "Tim Burton"
-      }
-    ],
-    "uid": "tt0099487~2"
-  },
-  {
-    "id": "tt0099487",
-    "title": "Edward Scissorhands",
-    "sortTitle": "Edward Scissorhands",
-    "director": "Tim Burton",
-    "year": "1990",
-    "actors": [
-      "Johnny Depp",
-      "Winona Ryder",
-      "Dianne Wiest",
-      "Anthony Michael Hall",
-      "Kathy Baker",
-      "Robert Oliveri",
-      "Conchata Ferrell",
-      "Caroline Aaron",
-      "Dick Anthony Williams",
-      "O-Lan Jones"
-    ],
-    "genre": "Drama",
-    "medium": "DVD",
-    "cover": "thumbs/tt0099487.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Caroline Thompson"
-      },
-      {
-        "job": "Story",
-        "name": "Caroline Thompson"
-      },
-      {
-        "job": "Story",
-        "name": "Tim Burton"
-      }
-    ],
-    "uid": "tt0099487~3"
-  },
-  {
-    "id": "tt0104815",
-    "title": "El Mariachi",
-    "sortTitle": "El Mariachi",
-    "director": "Robert Rodriguez",
-    "year": "1992",
-    "actors": [
-      "Carlos Gallardo",
-      "Consuelo Gómez",
-      "Jaime de Hoyos",
-      "Peter Marquardt",
-      "Reinol Martinez",
-      "Ramiro Gómez",
-      "Jesús López",
-      "Luis Baró",
-      "Oscar Fabila",
-      "Poncho Ramón"
-    ],
-    "genre": "Action",
-    "medium": "DVD",
-    "cover": "thumbs/tt0104815.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Robert Rodriguez"
-      }
-    ],
-    "uid": "tt0104815~0"
   },
   {
     "id": "tt0000000",
@@ -20071,7 +19290,7 @@
       "Udo Kier"
     ],
     "genre": "Action",
-    "medium": "VHS",
+    "medium": "DVD",
     "cover": "thumbs/tt0146675.jpg",
     "needsReview": "",
     "writers": [
@@ -20081,36 +19300,6 @@
       }
     ],
     "uid": "tt0146675~0"
-  },
-  {
-    "id": "tt1855199",
-    "title": "End of Watch",
-    "sortTitle": "End of Watch",
-    "director": "David Ayer",
-    "year": "2012",
-    "actors": [
-      "Jake Gyllenhaal",
-      "Michael Peña",
-      "Natalie Martinez",
-      "Anna Kendrick",
-      "David Harbour",
-      "Frank Grillo",
-      "America Ferrera",
-      "Cle Shaheed Sloan",
-      "Jaime Fitzsimons",
-      "Cody Horn"
-    ],
-    "genre": "Action",
-    "medium": "Blu-ray",
-    "cover": "thumbs/tt1855199.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "David Ayer"
-      }
-    ],
-    "uid": "tt1855199~0"
   },
   {
     "id": "tt1731141",
@@ -20475,53 +19664,6 @@
       }
     ],
     "uid": "tt0195685~0"
-  },
-  {
-    "id": "tt0195685",
-    "title": "Erin Brockovich",
-    "sortTitle": "Erin Brockovich",
-    "director": "Steven Soderbergh",
-    "year": "2000",
-    "actors": [
-      "Julia Roberts",
-      "David Brisbin",
-      "Dawn Didawick",
-      "Albert Finney",
-      "Valente Rodriguez",
-      "Conchata Ferrell",
-      "George Rocky Sullivan",
-      "Pat Skipper",
-      "Jack Gill",
-      "Irene Olga López"
-    ],
-    "genre": "Drama",
-    "medium": "DVD",
-    "cover": "thumbs/tt0195685.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Susannah Grant"
-      }
-    ],
-    "uid": "tt0195685~1"
-  },
-  {
-    "id": "tt1523988",
-    "title": "Escape From Death Row",
-    "sortTitle": "Escape From Death Row",
-    "director": "David Haycox",
-    "year": "2001",
-    "actors": [
-      "Jermell Fenner",
-      "Michael Ray Brown"
-    ],
-    "genre": "Documentary",
-    "medium": "DVD",
-    "cover": "thumbs/tt1523988-mwwwr26b.jpg",
-    "needsReview": "no cover art available",
-    "writers": [],
-    "uid": "tt1523988~0"
   },
   {
     "id": "tt0116225",
@@ -21561,44 +20703,6 @@
     "uid": "tt0120663~0"
   },
   {
-    "id": "tt0120663",
-    "title": "Eyes Wide Shut",
-    "sortTitle": "Eyes Wide Shut",
-    "director": "Stanley Kubrick",
-    "year": "1999",
-    "actors": [
-      "Tom Cruise",
-      "Nicole Kidman",
-      "Madison Eginton",
-      "Jackie Sawiris",
-      "Sydney Pollack",
-      "Leslie Lowe",
-      "Peter Hans Benson",
-      "Todd Field",
-      "Michael Doven",
-      "Sky Du Mont"
-    ],
-    "genre": "Drama",
-    "medium": "Blu-ray",
-    "cover": "thumbs/tt0120663.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Stanley Kubrick"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Frederic Raphael"
-      },
-      {
-        "job": "Novel",
-        "name": "Arthur Schnitzler"
-      }
-    ],
-    "uid": "tt0120663~1"
-  },
-  {
     "id": "tt5433138",
     "title": "F9: The Fast Saga",
     "sortTitle": "F9: The Fast Saga",
@@ -21640,44 +20744,6 @@
     ],
     "uid": "tt5433138~0",
     "customSort": "Fast 2021"
-  },
-  {
-    "id": "tt0119094",
-    "title": "Face/Off",
-    "sortTitle": "Face/Off",
-    "director": "John Woo",
-    "year": "1997",
-    "actors": [
-      "Gregg Shawzin",
-      "Thomas Jane",
-      "Tony Boldi",
-      "Dana Smith",
-      "Colm Feore",
-      "Tommy Flanagan",
-      "Laurence Walsh",
-      "Marco Kyris",
-      "CCH Pounder",
-      "Jacinto Rodriguez"
-    ],
-    "genre": "Action",
-    "medium": "VHS",
-    "cover": "thumbs/tt0119094.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Mike Werb"
-      },
-      {
-        "job": "Writer",
-        "name": "Michael Colleary"
-      },
-      {
-        "job": "Storyboard",
-        "name": "John Woo"
-      }
-    ],
-    "uid": "tt0119094~0"
   },
   {
     "id": "tt0119094",
@@ -22019,36 +21085,6 @@
       "The Boy With the X-Ray Eyes (1999)",
       "Dumb Luck (2001)"
     ]
-  },
-  {
-    "id": "tt0072855",
-    "title": "Family Enforcer",
-    "sortTitle": "Family Enforcer",
-    "director": "Ralph De Vito",
-    "year": "1976",
-    "actors": [
-      "Joe Cortese",
-      "Lou Criscuolo",
-      "Joe Pesci",
-      "Bobby Alto",
-      "Frank Vincent",
-      "Keith Davis",
-      "Jack Ramage",
-      "Anne Johns",
-      "Bob D'Andrea",
-      "Victoria Hale"
-    ],
-    "genre": "Action",
-    "medium": "DVD",
-    "cover": "thumbs/tt0072855.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Ralph De Vito"
-      }
-    ],
-    "uid": "tt0072855~0"
   },
   {
     "id": "tt0218967",
@@ -22415,36 +21451,6 @@
     "uid": "tt0104231~0"
   },
   {
-    "id": "tt0297884",
-    "title": "Far From Heaven",
-    "sortTitle": "Far From Heaven",
-    "director": "Todd Haynes",
-    "year": "2002",
-    "actors": [
-      "Julianne Moore",
-      "Dennis Quaid",
-      "Dennis Haysbert",
-      "Patricia Clarkson",
-      "Viola Davis",
-      "James Rebhorn",
-      "Bette Henritze",
-      "Michael Gaston",
-      "Ryan Ward",
-      "Lindsay Andretta"
-    ],
-    "genre": "Drama",
-    "medium": "DVD",
-    "cover": "thumbs/tt0297884.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Todd Haynes"
-      }
-    ],
-    "uid": "tt0297884~0"
-  },
-  {
     "id": "tt1013752",
     "title": "Fast & Furious",
     "sortTitle": "Fast & Furious",
@@ -22669,40 +21675,6 @@
     ],
     "uid": "tt1596343~0",
     "customSort": "Fast 2011"
-  },
-  {
-    "id": "tt0083929",
-    "title": "Fast Times at Ridgemont High",
-    "sortTitle": "Fast Times at Ridgemont High",
-    "director": "Amy Heckerling",
-    "year": "1982",
-    "actors": [
-      "Sean Penn",
-      "Jennifer Jason Leigh",
-      "Judge Reinhold",
-      "Robert Romanus",
-      "Brian Backer",
-      "Phoebe Cates",
-      "Ray Walston",
-      "Scott Thomson",
-      "Vincent Schiavelli",
-      "Amanda Wyss"
-    ],
-    "genre": "Comedy",
-    "medium": "DVD",
-    "cover": "thumbs/tt0083929.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Cameron Crowe"
-      },
-      {
-        "job": "Novel",
-        "name": "Cameron Crowe"
-      }
-    ],
-    "uid": "tt0083929~0"
   },
   {
     "id": "tt1433108",
@@ -23239,78 +22211,6 @@
     "uid": "tt1082601~0"
   },
   {
-    "id": "tt1144884",
-    "title": "The Final Destination",
-    "sortTitle": "Final Destination",
-    "director": "David R. Ellis",
-    "year": "2009",
-    "actors": [
-      "Bobby Campo",
-      "Shantel VanSanten",
-      "Nick Zano",
-      "Haley Webb",
-      "Mykelti Williamson",
-      "Krista Allen",
-      "Andrew Fiscella",
-      "Justin Welborn",
-      "Stephanie Honore",
-      "Lara Grice"
-    ],
-    "genre": "Horror",
-    "medium": "DVD",
-    "cover": "thumbs/tt1144884.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Eric Bress"
-      },
-      {
-        "job": "Characters",
-        "name": "Jeffrey Reddick"
-      }
-    ],
-    "uid": "tt1144884~0"
-  },
-  {
-    "id": "tt0414982",
-    "title": "Final Destination 3",
-    "sortTitle": "Final Destination 3",
-    "director": "James Wong",
-    "year": "2006",
-    "actors": [
-      "Mary Elizabeth Winstead",
-      "Ryan Merriman",
-      "Kris Lemche",
-      "Alexz Johnson",
-      "Sam Easton",
-      "Jesse Moss",
-      "Gina Holden",
-      "Texas Battle",
-      "Chelan Simmons",
-      "Yan-Kay Crystal Lowe"
-    ],
-    "genre": "Drama",
-    "medium": "DVD",
-    "cover": "thumbs/tt0414982.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "James Wong"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Glen Morgan"
-      },
-      {
-        "job": "Characters",
-        "name": "Jeffrey Reddick"
-      }
-    ],
-    "uid": "tt0414982~0"
-  },
-  {
     "id": "tt0000000",
     "title": "Final Destination: 5-Film Collection",
     "sortTitle": "Final Destination: 5-Film Collection",
@@ -23813,44 +22713,6 @@
     "year": "1986",
     "actors": [
       "Joey Cramer",
-      "Kenneth Ian Davis",
-      "Bruce Lake",
-      "Arnie Ross",
-      "Fritz Brauner",
-      "Tim Blaney",
-      "Tony Urbano",
-      "Rusty Pouch",
-      "Bob Barker",
-      "Michael Strano"
-    ],
-    "genre": "Adventure",
-    "medium": "VHS",
-    "cover": "thumbs/tt0091059.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Michael Burton"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Matt MacManus"
-      },
-      {
-        "job": "Original Story",
-        "name": "Mark H. Baker"
-      }
-    ],
-    "uid": "tt0091059~0"
-  },
-  {
-    "id": "tt0091059",
-    "title": "Flight of the Navigator",
-    "sortTitle": "Flight of the Navigator",
-    "director": "Randal Kleiser",
-    "year": "1986",
-    "actors": [
-      "Joey Cramer",
       "Paul Reubens",
       "Veronica Cartwright",
       "Cliff De Young",
@@ -24038,44 +22900,6 @@
     "uid": "tt0454824~0"
   },
   {
-    "id": "tt0454824",
-    "title": "Flyboys",
-    "sortTitle": "Flyboys",
-    "director": "Tony Bill",
-    "year": "2006",
-    "actors": [
-      "James Franco",
-      "Scott Hazell",
-      "Mac McDonald",
-      "Philip Winchester",
-      "Todd Boyce",
-      "Karen Ford",
-      "Ruth Bradley",
-      "Abdul Salis",
-      "Jean-Philippe Écoffey",
-      "Tim Pigott-Smith"
-    ],
-    "genre": "Action",
-    "medium": "DVD",
-    "cover": "thumbs/tt0454824.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "David S. Ward"
-      },
-      {
-        "job": "Author",
-        "name": "Phil Sears"
-      },
-      {
-        "job": "Author",
-        "name": "Blake T. Evans"
-      }
-    ],
-    "uid": "tt0454824~1"
-  },
-  {
     "id": "tt2381941",
     "title": "Focus",
     "sortTitle": "Focus",
@@ -24108,44 +22932,6 @@
       }
     ],
     "uid": "tt2381941~0"
-  },
-  {
-    "id": "tt0119141",
-    "title": "Fools Rush In",
-    "sortTitle": "Fools Rush In",
-    "director": "Andy Tennant",
-    "year": "1997",
-    "actors": [
-      "Matthew Perry",
-      "Salma Hayek",
-      "Jon Tenney",
-      "Carlos Gómez",
-      "Tomas Milian",
-      "Siobhan Fallon",
-      "John Bennett Perry",
-      "Stanley DeSantis",
-      "Suzanne Snyder",
-      "Anne Betancourt"
-    ],
-    "genre": "Comedy",
-    "medium": "DVD",
-    "cover": "thumbs/tt0119141.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Katherine Reback"
-      },
-      {
-        "job": "Story",
-        "name": "Katherine Reback"
-      },
-      {
-        "job": "Story",
-        "name": "Joan Taylor"
-      }
-    ],
-    "uid": "tt0119141~0"
   },
   {
     "id": "tt0087277",
@@ -24214,36 +23000,6 @@
       }
     ],
     "uid": "tt1068242~0"
-  },
-  {
-    "id": "tt0087277",
-    "title": "Footloose",
-    "sortTitle": "Footloose",
-    "director": "Herbert Ross",
-    "year": "1984",
-    "actors": [
-      "Kevin Bacon",
-      "Lori Singer",
-      "John Lithgow",
-      "Dianne Wiest",
-      "Chris Penn",
-      "Sarah Jessica Parker",
-      "John Laughlin",
-      "Elizabeth Gorcey",
-      "Frances Lee McCain",
-      "Jim Youngs"
-    ],
-    "genre": "Drama",
-    "medium": "DVD",
-    "cover": "thumbs/tt0087277.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Dean Pitchford"
-      }
-    ],
-    "uid": "tt0087277~1"
   },
   {
     "id": "tt0126916",
@@ -24474,48 +23230,6 @@
       }
     ],
     "uid": "tt0245120~0"
-  },
-  {
-    "id": "tt0061773",
-    "title": "Fort Yuma Gold",
-    "sortTitle": "Fort Yuma Gold",
-    "director": "Giorgio Ferroni",
-    "year": "1966",
-    "actors": [
-      "Giuliano Gemma",
-      "Dan Vadis",
-      "Sophie Daumier",
-      "Jacques Sernas",
-      "Nello Pazzafini",
-      "José Calvo",
-      "Ángel del Pozo",
-      "Jacques Herlin",
-      "Andrea Bosic",
-      "Antonio Molino Rojo"
-    ],
-    "genre": "Western",
-    "medium": "DVD",
-    "cover": "thumbs/tt0061773.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Massimiliano Capriccioli"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Sandro Continenza"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Gilles Morris-Dumoulin"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Leonardo Martín"
-      }
-    ],
-    "uid": "tt0061773~0"
   },
   {
     "id": "tt0369436",
@@ -24796,49 +23510,8 @@
         "name": "Victor Miller"
       }
     ],
-    "uid": "tt0329101~0"
-  },
-  {
-    "id": "tt0329101",
-    "title": "Freddy vs. Jason",
-    "sortTitle": "Freddy vs. Jason",
-    "director": "Ronny Yu",
-    "year": "2003",
-    "actors": [
-      "Robert Englund",
-      "Ken Kirzinger",
-      "Monica Keena",
-      "Jason Ritter",
-      "Kelly Rowland",
-      "Chris Marquette",
-      "Brendan Fletcher",
-      "Katharine Isabelle",
-      "Lochlyn Munro",
-      "Kyle Labine"
-    ],
-    "genre": "Action",
-    "medium": "DVD",
-    "cover": "thumbs/tt0329101.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Damian Shannon"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Mark Swift"
-      },
-      {
-        "job": "Characters",
-        "name": "Wes Craven"
-      },
-      {
-        "job": "Characters",
-        "name": "Victor Miller"
-      }
-    ],
-    "uid": "tt0329101~1"
+    "uid": "tt0329101~0",
+    "customSort": "Friday the 13th 11"
   },
   {
     "id": "tt0101917",
@@ -25168,7 +23841,8 @@
         "name": "DJ Pooh"
       }
     ],
-    "uid": "tt0293815~0"
+    "uid": "tt0293815~0",
+    "customSort": "Friday 3"
   },
   {
     "id": "tt0390022",
@@ -25343,67 +24017,6 @@
     "uid": "tt1438176~0"
   },
   {
-    "id": "tt0106973",
-    "title": "Frosty Returns",
-    "sortTitle": "Frosty Returns",
-    "director": "Evert Brown",
-    "year": "1992",
-    "actors": [
-      "Jonathan Winters",
-      "Jan Hooks",
-      "Andrea Martin",
-      "Brian Doyle-Murray",
-      "Elisabeth Moss",
-      "Michael Patrick Carter",
-      "John Goodman",
-      "Steve Stoliar",
-      "Phillip Glasser",
-      "Gail Lynch"
-    ],
-    "genre": "Animation",
-    "medium": "Blu-ray",
-    "cover": "thumbs/tt0106973.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Oliver Goldstick"
-      },
-      {
-        "job": "Story",
-        "name": "Jim Lewis"
-      }
-    ],
-    "uid": "tt0106973~0"
-  },
-  {
-    "id": "tt0064349",
-    "title": "Frosty the Snowman",
-    "sortTitle": "Frosty the Snowman",
-    "director": "Jules Bass",
-    "year": "1969",
-    "actors": [
-      "Jimmy Durante",
-      "Billy De Wolfe",
-      "Jackie Vernon",
-      "Paul Frees",
-      "June Foray",
-      "Arthur Rankin Jr.",
-      "Romeo Muller"
-    ],
-    "genre": "Animation",
-    "medium": "Blu-ray",
-    "cover": "thumbs/tt0064349.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Writer",
-        "name": "Romeo Muller"
-      }
-    ],
-    "uid": "tt0064349~0"
-  },
-  {
     "id": "tt2294629",
     "title": "Frozen",
     "sortTitle": "Frozen",
@@ -25488,48 +24101,6 @@
     "uid": "tt0106977~0"
   },
   {
-    "id": "tt0106977",
-    "title": "The Fugitive",
-    "sortTitle": "Fugitive",
-    "director": "Andrew Davis",
-    "year": "1993",
-    "actors": [
-      "Harrison Ford",
-      "Tommy Lee Jones",
-      "Sela Ward",
-      "Julianne Moore",
-      "Joe Pantoliano",
-      "Andreas Katsulas",
-      "Jeroen Krabbé",
-      "Daniel Roebuck",
-      "L. Scott Caldwell",
-      "Tom Wood"
-    ],
-    "genre": "Action",
-    "medium": "Blu-ray",
-    "cover": "thumbs/tt0106977.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Jeb Stuart"
-      },
-      {
-        "job": "Screenplay",
-        "name": "David Twohy"
-      },
-      {
-        "job": "Story",
-        "name": "David Twohy"
-      },
-      {
-        "job": "Characters",
-        "name": "Roy Huggins"
-      }
-    ],
-    "uid": "tt0106977~1"
-  },
-  {
     "id": "tt0093058",
     "title": "Full Metal Jacket",
     "sortTitle": "Full Metal Jacket",
@@ -25570,48 +24141,6 @@
       }
     ],
     "uid": "tt0093058~0"
-  },
-  {
-    "id": "tt0093058",
-    "title": "Full Metal Jacket",
-    "sortTitle": "Full Metal Jacket",
-    "director": "Stanley Kubrick",
-    "year": "1987",
-    "actors": [
-      "Matthew Modine",
-      "Adam Baldwin",
-      "Vincent D'Onofrio",
-      "R. Lee Ermey",
-      "Dorian Harewood",
-      "Kevyn Major Howard",
-      "Arliss Howard",
-      "Ed O'Ross",
-      "John Terry",
-      "Kieron Jecchinis"
-    ],
-    "genre": "Action",
-    "medium": "Blu-ray",
-    "cover": "thumbs/tt0093058.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Gustav Hasford"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Stanley Kubrick"
-      },
-      {
-        "job": "Screenplay",
-        "name": "Michael Herr"
-      },
-      {
-        "job": "Novel",
-        "name": "Gustav Hasford"
-      }
-    ],
-    "uid": "tt0093058~1"
   },
   {
     "id": "tt0369441",
@@ -27285,8 +25814,8 @@
   },
   {
     "id": "tt0423657",
-    "title": "Go Diego Go!: Diego's Halloween",
-    "sortTitle": "Go Diego Go!: Diego's Halloween",
+    "title": "Diego's Halloween",
+    "sortTitle": "Diego's Halloween",
     "director": "Olexa Hewryk",
     "year": "2005",
     "actors": [
@@ -36790,8 +35319,8 @@
   },
   {
     "id": "tt0446059",
-    "title": "Jet Li's Fearless",
-    "sortTitle": "Jet Li's Fearless",
+    "title": "Fearless",
+    "sortTitle": "Fearless",
     "director": "Ronny Yu",
     "year": "2006",
     "actors": [
@@ -40434,8 +38963,8 @@
   },
   {
     "id": "tt0000000",
-    "title": "Leading Men Collection: Denzel Washington",
-    "sortTitle": "Leading Men Collection: Denzel Washington",
+    "title": "4 Movie Leading Men Collection: Denzel Washington",
+    "sortTitle": "4 Movie Leading Men Collection: Denzel Washington",
     "director": "",
     "year": "2013",
     "actors": [],
@@ -44887,48 +43416,6 @@
       }
     ],
     "uid": "tt3659388~1"
-  },
-  {
-    "id": "tt0848228",
-    "title": "Marvel's The Avengers",
-    "sortTitle": "Marvel's The Avengers",
-    "director": "Joss Whedon",
-    "year": "2012",
-    "actors": [
-      "Robert Downey Jr.",
-      "Chris Evans",
-      "Mark Ruffalo",
-      "Chris Hemsworth",
-      "Scarlett Johansson",
-      "Jeremy Renner",
-      "Tom Hiddleston",
-      "Clark Gregg",
-      "Cobie Smulders",
-      "Stellan Skarsgård"
-    ],
-    "genre": "Action",
-    "medium": "Blu-ray",
-    "cover": "thumbs/tt0848228.jpg",
-    "needsReview": "",
-    "writers": [
-      {
-        "job": "Screenplay",
-        "name": "Joss Whedon"
-      },
-      {
-        "job": "Story",
-        "name": "Zak Penn"
-      },
-      {
-        "job": "Story",
-        "name": "Joss Whedon"
-      },
-      {
-        "job": "Characters",
-        "name": "Jack Kirby"
-      }
-    ],
-    "uid": "tt0848228~1"
   },
   {
     "id": "tt0116999",
@@ -49737,8 +48224,8 @@
   },
   {
     "id": "tt0057775",
-    "title": "National Geographic: Egypt Eternal: The Quest for Lost Tombs",
-    "sortTitle": "National Geographic: Egypt Eternal: The Quest for Lost Tombs",
+    "title": "Egypt Eternal: The Quest for Lost Tombs",
+    "sortTitle": "Egypt Eternal: The Quest for Lost Tombs",
     "director": "Aram Boyajian",
     "year": "2002",
     "actors": [
@@ -50337,7 +48824,8 @@
         "name": "DJ Pooh"
       }
     ],
-    "uid": "tt0195945~0"
+    "uid": "tt0195945~0",
+    "customSort": "Friday 2"
   },
   {
     "id": "tt1458175",
@@ -54514,8 +53002,8 @@
   },
   {
     "id": "tt0000000",
-    "title": "Phantoms / The Faculty",
-    "sortTitle": "Phantoms / The Faculty",
+    "title": "The Faculty / Phantoms",
+    "sortTitle": "Faculty / Phantoms",
     "director": "",
     "year": "1998",
     "actors": [],
@@ -54524,7 +53012,11 @@
     "cover": "thumbs/tt0000000-mwwrom0v.jpg",
     "needsReview": "no director; no actors; no TMDB match found; no cover art available",
     "writers": [],
-    "uid": "tt0000000~69"
+    "uid": "tt0000000~69",
+    "contents": [
+      "The Faculty",
+      "Phantoms"
+    ]
   },
   {
     "id": "tt0117333",
@@ -73509,8 +72001,8 @@
   },
   {
     "id": "tt0000000",
-    "title": "The Ugly Truth / The Back-up Plan / The Bounty Hunter / How Do You Know",
-    "sortTitle": "Ugly Truth / The Back-up Plan / The Bounty Hunter / How Do You Know",
+    "title": "Date Night 4-Movie Collection",
+    "sortTitle": "Date Night 4-Movie Collection",
     "director": "",
     "year": "2010",
     "actors": [],
@@ -73519,7 +72011,13 @@
     "cover": "thumbs/tt0000000-mwwttsax.jpg",
     "needsReview": "no director; no actors; no TMDB match found; no cover art available",
     "writers": [],
-    "uid": "tt0000000~91"
+    "uid": "tt0000000~91",
+    "contents": [
+      "The Ugly Truth",
+      "The Back-up Plan",
+      "The Bounty Hunter",
+      "How Do You Know"
+    ]
   },
   {
     "id": "tt0217869",
@@ -80710,6 +79208,204 @@
     "genre": "Drama",
     "medium": "DVD",
     "cover": "thumbs/tt0085382.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "tt0246578",
+    "uid": "ufy9syc3hngl",
+    "title": "Donnie Darko",
+    "sortTitle": "Donnie Darko",
+    "director": "Richard Kelly",
+    "year": "2001",
+    "actors": [
+      "Jake Gyllenhaal",
+      "Jena Malone",
+      "James Duval",
+      "Drew Barrymore",
+      "Beth Grant",
+      "Maggie Gyllenhaal",
+      "Mary McDonnell",
+      "Holmes Osborne",
+      "Noah Wyle",
+      "Katharine Ross"
+    ],
+    "writers": [
+      {
+        "job": "Writer",
+        "name": "Richard Kelly"
+      }
+    ],
+    "genre": "Fantasy",
+    "medium": "DVD",
+    "cover": "thumbs/tt0246578.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "tmdb-1203686",
+    "uid": "u76f0gn4c7zj",
+    "title": "Dr. Demento's 20th Anniversary TV Party",
+    "sortTitle": "Dr. Demento's 20th Anniversary TV Party",
+    "director": "Jay Levey",
+    "year": "1991",
+    "actors": [
+      "Barry Hansen"
+    ],
+    "writers": [],
+    "genre": "Music",
+    "medium": "VHS",
+    "cover": "thumbs/tmdb-1203686.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "tt0097236",
+    "uid": "u61l66rhli3o",
+    "title": "Dream a Little Dream",
+    "sortTitle": "Dream a Little Dream",
+    "director": "Marc Rocco",
+    "year": "1989",
+    "actors": [
+      "Jason Robards",
+      "Corey Feldman",
+      "Piper Laurie",
+      "Meredith Salenger",
+      "Harry Dean Stanton",
+      "Corey Haim",
+      "Susan Blakely",
+      "William McNamara",
+      "Matt Adler",
+      "Victoria Jackson"
+    ],
+    "writers": [
+      {
+        "job": "Screenplay",
+        "name": "Marc Rocco"
+      },
+      {
+        "job": "Screenplay",
+        "name": "D.E. Eisenberg"
+      },
+      {
+        "job": "Screenplay",
+        "name": "Daniel Jay Franklin"
+      },
+      {
+        "job": "Original Story",
+        "name": "Daniel Jay Franklin"
+      }
+    ],
+    "genre": "Fantasy",
+    "medium": "VHS",
+    "cover": "thumbs/tt0097236.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "tt0449010",
+    "uid": "uepcp8u462rd",
+    "title": "Eragon",
+    "sortTitle": "Eragon",
+    "director": "Stefen Fangmeier",
+    "year": "2006",
+    "actors": [
+      "Ed Speleers",
+      "Jeremy Irons",
+      "Sienna Guillory",
+      "Robert Carlyle",
+      "John Malkovich",
+      "Garrett Hedlund",
+      "Alun Armstrong",
+      "Djimon Hounsou",
+      "Joss Stone",
+      "Rachel Weisz"
+    ],
+    "writers": [
+      {
+        "job": "Screenplay",
+        "name": "Peter Buchman"
+      },
+      {
+        "job": "Novel",
+        "name": "Christopher Paolini"
+      }
+    ],
+    "genre": "Fantasy",
+    "medium": "DVD",
+    "cover": "thumbs/tt0449010.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "tt0308644",
+    "uid": "uf25ihwre8y5",
+    "title": "Finding Neverland",
+    "sortTitle": "Finding Neverland",
+    "director": "Marc Forster",
+    "year": "2004",
+    "actors": [
+      "Johnny Depp",
+      "Kate Winslet",
+      "Julie Christie",
+      "Dustin Hoffman",
+      "Freddie Highmore",
+      "Radha Mitchell",
+      "Kate Maberly",
+      "Joe Prospero",
+      "Nick Roud",
+      "Luke Spill"
+    ],
+    "writers": [
+      {
+        "job": "Screenplay",
+        "name": "David Magee"
+      },
+      {
+        "job": "Author",
+        "name": "Allan Knee"
+      }
+    ],
+    "genre": "Drama",
+    "medium": "DVD",
+    "cover": "thumbs/tt0308644.jpg",
+    "needsReview": ""
+  },
+  {
+    "id": "tt0357668",
+    "uid": "ukfxj9jy66hx",
+    "title": "The Flyboys",
+    "sortTitle": "Flyboys",
+    "director": "Rocco DeVilliers",
+    "year": "2008",
+    "actors": [
+      "Jesse James",
+      "Reiley McClendon",
+      "Stephen Baldwin",
+      "Tom Sizemore",
+      "J. Todd Adams",
+      "Dallen Gettling",
+      "Jennifer Slimko",
+      "Robert Costanzo",
+      "Vince Cecere",
+      "Frank D'Amico"
+    ],
+    "writers": [
+      {
+        "job": "Screenplay",
+        "name": "Jason DeVilliers"
+      },
+      {
+        "job": "Screenplay",
+        "name": "Richard Dutcher"
+      },
+      {
+        "job": "Screenplay",
+        "name": "Rocco DeVilliers"
+      },
+      {
+        "job": "Story",
+        "name": "Rocco DeVilliers"
+      }
+    ],
+    "genre": "Adventure",
+    "medium": "DVD",
+    "cover": "thumbs/tt0357668.jpg",
     "needsReview": ""
   }
 ]
